@@ -2,7 +2,7 @@
 day <- as.integer(readline("Enter day number (1-7): "))
 if (!is.na(day) && day >= 1 && day <= 7) {
   day_name <- switch(day,
-    "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"
+    "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday","Sunday"
   )
   cat("Day:", day_name, "\n")
 } else {
